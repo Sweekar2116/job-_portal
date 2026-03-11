@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Candidate Dashboard</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Candidate Dashboard</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="jobs.html">Browse Jobs</a>
+      <a href="employer-dashboard.html">Employer Dashboard</a>
+      <a href="#" onclick="logout()">Logout</a>
+    </nav>
+  </header>
+  <section>
+    <div class="dashboard-box">
+      <h2>Your Profile</h2>
+      <p id="candidate-username"></p>
+      <h3>Your Applications</h3>
+      <ul id="application-list"></ul>
+    </div>
+    <div class="dashboard-box">
+      <h2>Latest Jobs</h2>
+      <div id="latest-jobs">Loading jobs...</div>
+    </div>
+  </section>
+  <script src="script.js"></script>
+</body>
+</html>

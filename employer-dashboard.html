@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Employer Dashboard</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Employer Dashboard</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="jobs.html">Browse Jobs</a>
+      <a href="candidate-dashboard.html">Candidate Dashboard</a>
+      <a href="#" onclick="logout()">Logout</a>
+    </nav>
+  </header>
+  <section>
+    <div class="dashboard-box">
+      <h2>Post a Job</h2>
+      <form id="postJobForm">
+        <div class="input-box">
+          <input type="text" id="jobTitle" required placeholder=" " />
+          <label for="jobTitle">Job Title</label>
+        </div>
+        <div class="input-box">
+          <input type="text" id="companyName" required placeholder=" " />
+          <label for="companyName">Company Name</label>
+        </div>
+        <div class="input-box">
+          <input type="text" id="jobLocation" required placeholder=" " />
+          <label for="jobLocation">Location</label>
+        </div>
+        <div class="input-box">
+          <input type="text" id="jobBrief" required placeholder=" " />
+          <label for="jobBrief">Short Description</label>
+        </div>
+        <button type="submit">Post Job</button>
+      </form>
+      <h3>Your Posted Jobs</h3>
+      <ul id="posted-job-list"></ul>
+    </div>
+  </section>
+  <script src="script.js"></script>
+</body>
+</html>
